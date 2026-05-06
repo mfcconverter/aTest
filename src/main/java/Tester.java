@@ -1,5 +1,5 @@
 public class Tester {
     public static void main(String[] args) {
-        System.out.println("Reset");
+        System.out.println("Dev 7");
     }
 }
